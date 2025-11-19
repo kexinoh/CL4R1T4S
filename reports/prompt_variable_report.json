@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "root": "/workspace"
+  },
+  "summary": {
+    "total_files": 59,
+    "files_with_placeholders": 1,
+    "total_placeholders": 11,
+    "unique_placeholders": [
+      "\"queries\": [\"+GPT4 performance on +MMLU benchmark --QDF=1\"]",
+      "\"queries\": [\"+Office closed week of July 2024 --QDF=5\", \"+オフィス 2024年7月 週 閉鎖 --QDF=5\"]",
+      "\"queries\": [\"+Office closed week of July 2024 --QDF=5\"]",
+      "\"queries\": [\"Best practices for +security and +privacy for +cloud storage --QDF=2\"]",
+      "\"queries\": [\"Customer Management System integration with +email marketing --QDF=2\"]",
+      "\"queries\": [\"GDP of +France in the 1970s --QDF=0\", \"GDP of +Italy in the 1970s --QDF=0\"]",
+      "\"queries\": [\"GPQA results for +(4o model)\", \"4o model accuracy +(GPQA)\", \"resultados de GPQA para +(modelo 4o)\", \"precisión del modelo 4o +(GPQA)\"]",
+      "\"queries\": [\"Launch date for +Metamoose --QDF=4\"]",
+      "\"queries\": [\"current projects OKRs for +Design team --QDF=3\"]",
+      "\"queries\": [\"current projects tasks for +(John Doe) --QDF=3\"]",
+      "\"queries\": [\"current projects tasks for +(Kim Minjun) --QDF=3\", \"현재 프로젝트 및 작업 +(김민준) --QDF=3\"]"
+    ],
+    "overall_placeholder_char_share": 0.0008983012323230328,
+    "bucket_counts": {
+      "search_query_template": 9,
+      "user_profile": 1,
+      "temporal/current_time": 1
+    }
+  },
+  "files": [
+    {
+      "path": "ANTHROPIC/Claude-4.1.txt",
+      "total_chars": 58198,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "ANTHROPIC/Claude_4.txt",
+      "total_chars": 64473,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "ANTHROPIC/Claude_Code_03-04-24.md",
+      "total_chars": 1642,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "ANTHROPIC/Claude_Sonnet-4.5_Sep-29-2025.txt",
+      "total_chars": 85264,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "ANTHROPIC/Claude_Sonnet_3.5.md",
+      "total_chars": 22961,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "ANTHROPIC/Claude_Sonnet_3.7_New.txt",
+      "total_chars": 63403,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "ANTHROPIC/UserStyle_Modes.md",
+      "total_chars": 3749,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "BOLT/Bolt.txt",
+      "total_chars": 16084,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "BRAVE/LEO_Aug-31-2025",
+      "total_chars": 2967,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "CLINE/Cline.md",
+      "total_chars": 47221,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "CLUELY/Cluely.mkd",
+      "total_chars": 4759,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "CURSOR/Cursor_2.0_Sys_Prompt.txt",
+      "total_chars": 23082,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "CURSOR/Cursor_Prompt.md",
+      "total_chars": 5469,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "CURSOR/Cursor_Tools.md",
+      "total_chars": 7198,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "DEVIN/Devin2_09-08-2025.md",
+      "total_chars": 50811,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "DEVIN/Devin_2.0.md",
+      "total_chars": 6056,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "DEVIN/Devin_2.0_Commands.md",
+      "total_chars": 29589,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "DIA/Dia_CodingSkill.txt",
+      "total_chars": 21178,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "DIA/Dia_DraftSkill.txt",
+      "total_chars": 8922,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "FACTORY/DROID.txt",
+      "total_chars": 16777,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "GOOGLE/Gemini-2.5-Pro-04-18-2025.md",
+      "total_chars": 11987,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "GOOGLE/Gemini_Diffusion.md",
+      "total_chars": 6541,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "GOOGLE/Gemini_Gmail_Assistant.txt",
+      "total_chars": 4542,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "HUME/Hume_Voice_AI.md",
+      "total_chars": 4436,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "LOVABLE/Lovable_2.0.txt",
+      "total_chars": 16600,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MANUS/Manus_Functions.txt",
+      "total_chars": 25950,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MANUS/Manus_Prompt.txt",
+      "total_chars": 13972,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "META/Llama4_WhatsApp.txt",
+      "total_chars": 3949,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MINIMAX/MiniMax.txt",
+      "total_chars": 2495,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MISTRAL/LeChat.md",
+      "total_chars": 6630,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MOONSHOT/Kimi_2_July-11-2025.txt",
+      "total_chars": 1404,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MOONSHOT/Kimi_K2_Thinking.txt",
+      "total_chars": 955,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "MULTION/MultiOn.md",
+      "total_chars": 9290,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/Atlas_10-21-25.txt",
+      "total_chars": 33404,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/ChatGPT-4o_Sep-27-25.txt",
+      "total_chars": 8829,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/ChatGPT5-08-07-2025.mkd",
+      "total_chars": 27685,
+      "placeholder_count": 11,
+      "unique_placeholders": [
+        "\"queries\": [\"+GPT4 performance on +MMLU benchmark --QDF=1\"]",
+        "\"queries\": [\"+Office closed week of July 2024 --QDF=5\", \"+オフィス 2024年7月 週 閉鎖 --QDF=5\"]",
+        "\"queries\": [\"+Office closed week of July 2024 --QDF=5\"]",
+        "\"queries\": [\"Best practices for +security and +privacy for +cloud storage --QDF=2\"]",
+        "\"queries\": [\"Customer Management System integration with +email marketing --QDF=2\"]",
+        "\"queries\": [\"GDP of +France in the 1970s --QDF=0\", \"GDP of +Italy in the 1970s --QDF=0\"]",
+        "\"queries\": [\"GPQA results for +(4o model)\", \"4o model accuracy +(GPQA)\", \"resultados de GPQA para +(modelo 4o)\", \"precisión del modelo 4o +(GPQA)\"]",
+        "\"queries\": [\"Launch date for +Metamoose --QDF=4\"]",
+        "\"queries\": [\"current projects OKRs for +Design team --QDF=3\"]",
+        "\"queries\": [\"current projects tasks for +(John Doe) --QDF=3\"]",
+        "\"queries\": [\"current projects tasks for +(Kim Minjun) --QDF=3\", \"현재 프로젝트 및 작업 +(김민준) --QDF=3\"]"
+      ],
+      "placeholder_char_share": 0.03283366443922702,
+      "bucket_counts": {
+        "search_query_template": 9,
+        "user_profile": 1,
+        "temporal/current_time": 1
+      }
+    },
+    {
+      "path": "OPENAI/ChatGPT_4.1_05-15-2025.txt",
+      "total_chars": 9206,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/ChatGPT_4o_04-25-2025.txt",
+      "total_chars": 8618,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/ChatGPT_Personality_v2_Change.md",
+      "total_chars": 1195,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/ChatGPT_o3_o4-mini_04-16-2025",
+      "total_chars": 15358,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/ChatKit_Docs__Oct-6-25.txt",
+      "total_chars": 73063,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/Codex.md",
+      "total_chars": 6238,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/Codex_Sep-15-2025.md",
+      "total_chars": 11697,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/GPT-4.5_02-27-25.md",
+      "total_chars": 8570,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "OPENAI/GPT-4o_Image_Gen_Postfill.txt",
+      "total_chars": 278,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "PERPLEXITY/Perplexity_Deep_Research.txt",
+      "total_chars": 7618,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "REPLIT/Replit_Agent.md",
+      "total_chars": 6716,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "REPLIT/Replit_Functions.md",
+      "total_chars": 20786,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "REPLIT/Replit_Initial_Code_Generation_Prompt.md",
+      "total_chars": 4499,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "SAMEDEV/Same_Dev.txt",
+      "total_chars": 22041,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "VERCEL V0/Vercel_v0.txt",
+      "total_chars": 19955,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "WINDSURF/Windsurf_Prompt.md",
+      "total_chars": 8957,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "WINDSURF/Windsurf_Tools.md",
+      "total_chars": 24803,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "XAI/GROK-4-NEW_Jul-13-2025",
+      "total_chars": 9677,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "XAI/GROK-4.1_Nov-17-2025.txt",
+      "total_chars": 13737,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "XAI/Grok-Code-Fast-1_Aug-26-2025.txt",
+      "total_chars": 3915,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "XAI/Grok3.md",
+      "total_chars": 2851,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "XAI/Grok3_updated_07-08-2025.md",
+      "total_chars": 3652,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    },
+    {
+      "path": "XAI/Grok4-July-10-2025.md",
+      "total_chars": 10008,
+      "placeholder_count": 0,
+      "unique_placeholders": [],
+      "placeholder_char_share": 0.0,
+      "bucket_counts": {}
+    }
+  ]
+}
